@@ -3,7 +3,6 @@
 ## Scenes
  * Start game scene
  * Game scene
- * Pause scene
  * Shopping scene
 
 ## Weapons
